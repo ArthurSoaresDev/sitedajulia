@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para o Amor da Minha Vida ❤️</title>
+  <style>
+    :root{
+      --rosa: #ffb6c1;
+      --bg1: #ffe0e9;
+      --bg2: #fff5f7;
+      --txt: #333;
+    }
+    *{box-sizing: border-box}
+    body{
+      margin:0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(to right, var(--bg1), var(--bg2));
+      color: var(--txt);
+      text-align:center;
+      overflow-x:hidden;
+    }
+
+    /* Fundo de corações */
+    .hearts{position:fixed; inset:0; z-index:0; overflow:hidden; pointer-events:none}
+    .heart{position:absolute; bottom:-10px; font-size:20px; color:rgba(255,105,180,.6); animation:subir 6s linear infinite}
+    @keyframes subir{0%{transform:translateY(0) scale(1); opacity:1}100%{transform:translateY(-110vh) scale(1.5); opacity:0}}
+
+    header, main, footer{position:relative; z-index:1}
+
+    header{
+      padding:40px 20px; background:var(--rosa); color:#fff; font-size:2rem; font-weight:700;
+      box-shadow:0 4px 10px rgba(0,0,0,.1)
+    }
+
+    main{max-width:1000px; margin:0 auto; padding: 0 16px}
+
+    section{max-width:900px; margin:40px auto; padding:20px}
+
+    /* Animação ao rolar (progressive enhancement) */
+    .reveal{opacity:0; transform:translateY(40px); transition:opacity .8s ease, transform .8s ease}
+    .reveal.show{opacity:1; transform:translateY(0)}
+
+    .mensagem{
+      font-size:1.2rem; line-height:1.8; background:#fff; padding:24px; border-radius:16px;
+      box-shadow:0 3px 8px rgba(0,0,0,.1); margin-bottom:32px
+    }
+
+    .galeria{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:16px}
+    .galeria img{width:100%; display:block; border-radius:14px; box-shadow:0 3px 8px rgba(0,0,0,.15); transition:transform .25s}
+    .galeria img:hover{transform:scale(1.04)}
+
+    footer{margin-top:50px; padding:20px; background:var(--rosa); color:#fff; font-size:1rem}
+    .coracao{font-size:1.5rem; animation:pulsar 1.2s infinite}
+    @keyframes pulsar{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+  </style>
+</head>
+<body>
+  <!-- Fundo de corações subindo -->
+  <div class="hearts" aria-hidden="true"></div>
+
+  <header>
+    💖 Para o Amor da Minha Vida 💖
+  </header>
+
+  <main>
+    <!-- Seções originais preservadas -->
+    <section class="reveal">
+      <div class="mensagem">
+        <p>Meu amor, este site é apenas uma pequena forma de mostrar o quanto você é especial para mim.
+        Cada momento ao seu lado é um presente, e cada sorriso seu é a razão da minha felicidade.
+        Te amo hoje, amanhã e para sempre! 💕</p>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2>Nossas Memórias 📸</h2>
+      <div class="galeria">
+        <!-- Substitua pelos seus arquivos de imagem -->
+        <img src="foto1.jpg" alt="Nós dois" />
+        <img src="foto2.jpg" alt="Momentos felizes" />
+        <img src="foto3.jpg" alt="Amor da minha vida" />
+        <img src="foto4.jpg" alt="Nosso sorriso" />
+        <img src="foto5.jpg" alt="Momentos especiais" />
+        <img src="foto6.jpg" alt="Nosso futuro" />
+      </div>
+    </section>
+
+    <!-- NOVA seção extra de texto no final -->
+    <section class="reveal">
+      <div class="mensagem">
+        <h2>A última carta 💌</h2>
+        <p>
+           "Essa é minha última carta de amor
+Amor, fiquei procurando motivos pro nosso término, talvez fosse o destino ou só a hora de tudo acabar?
+Como um casa invejável acabou assim? Busco respostas em outros lugares, outros olhares, mas nada justifica a sua falta.
+Como me encontrei no vazio sem quem eu tanto amava?
+Pensamentos que me lembram você e quanto a gente se sentia forte juntos, momentos e lembranças registradas no meu coração insistem em lembrar que você se foi.
+Escutar sua voz e acordar te procurando, não encontrar nem seu nas barras de notificações foi tão estranho, "Arthur, Acorda" - dizia uma voz suave, como se me pedisse para abrir meus olhos.
+No trem, no Metrô, no Shopping, nos detalhes, nas risadas, no seu sorriso, e na sua voz que ecoa na minha mente.
+"Ah se liga", dizia ela sem graça quando eu fazia piada, acho que foi um dos sentimentos mais verdadeiros que já senti quando eu te fiz sorrir...
+Escrevo essa carta em lágrimas porque já sei a provável reposta, mas ainda assim, como esquecer a minha primeira namorada? Quem eu sempre tentei proteger e fazer feliz, eu que sempre me entreguei por inteiro, colocando meu ego de lado porque o Destino te colocou na minha vida no buffet aquele dia. Talvez por inexperiência o casal que dava inveja se foi...
+No final desta carta eu quero dizer que cada momento foi único, talvez eu não soube aproveitar..
+Vou sentir saudade do seu sorriso, dos momentos de carinho, do seu bom dia, da família que eu amava, dos momentos as sós, as brincadeiras, do seu cabelo e principalmente dos seus olhos.
+Eu te amo Júlia Schmitutz, sinto sua falta."
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Feito com <span class="coracao">❤️</span> só para você
+  </footer>
+
+  <script>
+    // Animação de revelar ao rolar
+    const sections = document.querySelectorAll('section.reveal');
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          obs.unobserve(entry.target); // revela uma vez
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -10% 0px' });
+
+    sections.forEach(sec => observer.observe(sec));
+
+    // Garantir que o que já estiver na tela apareça imediatamente
+    window.addEventListener('DOMContentLoaded', () => {
+      sections.forEach(sec => {
+        const rect = sec.getBoundingClientRect();
+        const visivel = rect.top < window.innerHeight * 0.9 && rect.bottom > 0;
+        if (visivel) sec.classList.add('show');
+      });
+    });
+
+    // Corações subindo continuamente
+    const heartsContainer = document.querySelector('.hearts');
+    function criarCoracao(){
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.textContent = '❤️';
+      heart.style.left = Math.random()*100 + 'vw';
+      heart.style.fontSize = (Math.random()*18 + 14) + 'px';
+      heart.style.animationDuration = (Math.random()*3 + 3) + 's';
+      heart.style.filter = `blur(${Math.random()*1.5}px)`;
+      heartsContainer.appendChild(heart);
+      setTimeout(()=> heart.remove(), 6500);
+    }
+    // Frequência suavizada
+    setInterval(criarCoracao, 350);
+  </script>
+</body>
+</html>

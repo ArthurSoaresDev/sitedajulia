@@ -1,0 +1,143 @@
+h1{
+    display: grid;
+    justify-content: center;
+}
+
+
+
+.div1{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.div2{
+    display: none;
+    margin-top: 100px;
+}
+
+.div3{
+    display: none;
+    margin-top: 100px;
+    margin-left: 300px;
+}
+
+.div4{
+    display: none;
+    margin-top: 200px;
+    margin-left: 300px;
+}
+
+.div5{
+    display: none;
+    margin-top: 400px;
+    margin-left: 300px;
+}
+
+.div6{
+    display: none;
+    margin-top: 400px;
+    margin-left: 400px;
+}
+
+.div7{
+    display: none;
+    margin-top: 300px;
+    margin-left: 500px;
+}
+
+.div8{
+    display: none;
+    margin-top: 300px;
+    margin-left: 600px;
+}
+
+.div9{
+    display: none;
+    margin-top: 200px;
+    margin-left: 600px;
+}
+
+
+.div10{
+    display: none;
+    margin-top: 200px;
+    margin-left: 700px;
+}
+
+.div10{
+    display: none;
+    margin-top: 300px;
+    margin-left: 800px;
+}
+#coracao{
+     display: none;
+    justify-content: center;
+}
+
+
+/*--------------------------------- */
+
+
+.hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.heart {
+  position: absolute;
+  color: red;
+  font-size: 24px;
+  animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.5);
+    opacity: 0;
+  }
+}
+@media (max-width: 430px) {
+  h1 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  form p {
+    font-size: 0.95rem;
+  }
+
+  input[type="button"] {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+    margin: 5px;
+  }
+
+  /* Mantém cada div em posições diferentes, mas responsivas */
+  .div1 { margin-top: 10vh; margin-left: 10vw; }
+  .div2 { margin-top: 20vh; margin-left: 20vw; }
+  .div3 { margin-top: 30vh; margin-left: 5vw; }
+  .div4 { margin-top: 40vh; margin-left: 25vw; }
+  .div5 { margin-top: 50vh; margin-left: 10vw; }
+  .div6 { margin-top: 60vh; margin-left: 30vw; }
+  .div7 { margin-top: 20vh; margin-left: 50vw; }
+  .div8 { margin-top: 35vh; margin-left: 60vw; }
+  .div9 { margin-top: 45vh; margin-left: 15vw; }
+  .div10 { margin-top: 55vh; margin-left: 40vw; }
+
+  /* Redimensiona a imagem final */
+  #coracao img {
+    width: 120px;
+    height: auto;
+  }
+}
